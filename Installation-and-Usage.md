@@ -13,6 +13,10 @@ To add the dependency to your project using Xcode (12 or later assumed), choose 
 Then, in your AppDelegate after you initialize both Judo and Braze, call the following:
 
 ```swift
+import JudoSDK
+import AppboyKit
+import Judo_Braze
+
 Judo.sharedInstance.integrateWithBraze()
 ```
 
