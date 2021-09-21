@@ -17,6 +17,7 @@ import JudoSDK
 import AppboyKit
 import Judo_Braze
 
+// in didFinishLaunchingWithOptions, after already initializing Judo and Braze individually, add:
 Judo.sharedInstance.integrateWithBraze()
 ```
 
