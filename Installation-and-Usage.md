@@ -23,7 +23,7 @@ Judo.sharedInstance.integrateWithBraze()
 
 ## Event Tracking
 
-This is automatic; once you call `Judo.sharedInstance.integrateWithBraze()`, this is configured for you.
+This is automatic; once you call `Judo.sharedInstance.integrateWithBraze()`, this is configured for you. Look for the event `Judo Screen Viewed` appearing in Braze.
 
 ## In-App Messaging Setup
 
