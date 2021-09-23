@@ -1,4 +1,4 @@
-# Judo-Braze
+# Judo-Braze iOS
 
 You can use this library to facilitate integrating Judo with Braze, automatically tracking Judo Screen Views into Braze, and making it easy to launch Judo experiences as Braze IAM campaigns.
 
